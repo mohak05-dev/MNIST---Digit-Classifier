@@ -37,10 +37,3 @@ This repository demonstrates how to build, train, evaluate, and visualize predic
 * **Test Accuracy:** `~98.39%`
 
 ---
-
-## 🛠️ Prerequisites & Installation
-
-### 1. Clone the Repository
-```bash
-git clone [https://github.com/YOUR_GITHUB_USERNAME/your-repository-name.git](https://github.com/YOUR_GITHUB_USERNAME/your-repository-name.git)
-cd your-repository-name
